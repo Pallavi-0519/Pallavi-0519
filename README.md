@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Pallavi Myla</h1>
-<h3 align="center">Data Science Enthusiast | Turning Data into Insights</h3>
+<h3 align="center">Computer Science Undergraduate | Exploring Data Science & AI</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=pallavi-0519&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
@@ -25,9 +25,13 @@ Open to collaboration and continuous learning
 ---
 
 ## Currently Learning
-- SQL (Advanced Queries & Optimization)  
-- Machine Learning & Deep Learning  
-- Model deployment using Flask & Streamlit  
+- Advanced SQL and query optimization
+- Machine Learning and Deep Learning
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and intelligent systems
+- ML model deployment and pipelines
+- Git and system design fundamentals  
 
 ---
 
@@ -35,7 +39,8 @@ Open to collaboration and continuous learning
 - Python & Data Science projects  
 - Machine Learning & Recommendation Systems  
 - Data Visualization (Power BI, Python)
-- AI systems  
+- AI systems
+- open source projects
 
 ---
 
